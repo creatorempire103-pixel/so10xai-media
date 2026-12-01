@@ -14,10 +14,10 @@ export type Broll = {
 };
 
 export type Ev =
-  | {type: 'hook'; from: number; to: number; lines: Word[][]; accentLine?: number}
+  | {type: 'hook'; from: number; to: number; lines: Word[][]; accentLine?: number; size?: number}
   | {type: 'subtitle'; from: number; to: number; words: Word[]; big?: string[]}
   | {type: 'glowWord'; from: number; to: number; words: Word[]}
-  | {type: 'behindHead'; from: number; to: number; text: string; matte: string}
+  | {type: 'behindHead'; from: number; to: number; text: string; matte: string; y?: number}
   | {type: 'chips'; from: number; to: number; heading: string; items: Word[]}
   | {type: 'label'; from: number; to: number; text: string; x?: number; y?: number}
   | {type: 'lowerThird'; from: number; to: number; words: Word[]}
@@ -29,6 +29,9 @@ export type Edit = {
   video: string; // raw talking-head file in public/
   duration: number; // seconds to render
   brand: Brand;
+  // Moves all A-roll overlays down (px) when the speaker's face sits low in frame.
+  // Rule: overlays must stay below the chin. Reference framing = 0.
+  yShift?: number;
   colors?: Partial<Colors>;
   broll: Broll[];
   events: Ev[];

@@ -1,31 +1,624 @@
 {
-  "video": "raw.mp4",
-  "duration": 12.6,
-  "brand": {"bold": "SO10X", "regular": "AI", "show": true},
-  "broll": [
-    {"src": "broll.mp4", "from": 3.9, "to": 5.2, "look": "screen"}
-  ],
-  "events": [
-    {"type": "hook", "from": 0.0, "to": 1.4, "accentLine": 1, "lines": [
-      [{"w": "HOW", "t": 0.05}, {"w": "TO", "t": 0.3}],
-      [{"w": "GROW", "t": 0.6}, {"w": "FASTER", "t": 0.9}]]},
-    {"type": "behindHead", "from": 1.4, "to": 2.8, "text": "AI-READY", "matte": "matte1.webm"},
-    {"type": "hook", "from": 1.4, "to": 2.8, "accentLine": 0, "lines": [
-      [{"w": "YOUR", "t": 1.45}, {"w": "STORE", "t": 1.7}]]},
-    {"type": "chips", "from": 2.8, "to": 3.9, "heading": "MAKE SURE", "items": [
-      {"w": "Titles", "t": 2.95}, {"w": "Categories", "t": 3.25}, {"w": "Prices", "t": 3.55}]},
-    {"type": "lowerThird", "from": 4.0, "to": 5.2, "words": [
-      {"w": "1.", "t": 4.05}, {"w": "Describe", "t": 4.15}, {"w": "your", "t": 4.35}, {"w": "product", "t": 4.5},
-      {"w": "photos", "t": 4.7}, {"w": "in", "t": 4.85}, {"w": "alt", "t": 4.95}, {"w": "text", "t": 5.05}]},
-    {"type": "questionCard", "from": 5.2, "to": 6.6,
-      "small": [{"w": "That", "t": 5.25}, {"w": "say", "t": 5.45}, {"w": "exactly", "t": 5.65}],
-      "big": [{"w": "what", "t": 5.9}, {"w": "you", "t": 6.1}, {"w": "sell", "t": 6.3}]},
-    {"type": "blueCard", "from": 6.6, "to": 8.0, "boxes": [
-      {"w": "who it's for", "t": 7.0}, {"w": "why it's worth it", "t": 7.45}]},
-    {"type": "glowWord", "from": 8.0, "to": 9.2, "words": [{"w": "START", "t": 8.05}, {"w": "TODAY", "t": 8.5}]},
-    {"type": "subtitle", "from": 9.2, "to": 10.4, "big": ["MATCH"], "words": [
-      {"w": "are", "t": 9.25}, {"w": "accurate", "t": 9.4}, {"w": "and", "t": 9.7}, {"w": "MATCH", "t": 9.85}]},
-    {"type": "label", "from": 9.6, "to": 10.9, "text": "Products", "x": 150, "y": 1150},
-    {"type": "endCard", "from": 10.9, "to": 12.6, "title": "Explore AI Automation", "url": "your-site.com"}
-  ]
+ "video": "raw.mp4",
+ "duration": 53.9,
+ "yShift": 300,
+ "brand": {
+  "bold": "SO10X",
+  "regular": "AI",
+  "show": true
+ },
+ "broll": [],
+ "events": [
+  {
+   "type": "hook",
+   "from": 0.2,
+   "to": 1.2,
+   "accentLine": 1,
+   "lines": [
+    [
+     {
+      "w": "STOP",
+      "t": 0.28
+     },
+     {
+      "w": "WASTING",
+      "t": 0.49
+     }
+    ],
+    [
+     {
+      "w": "MONEY",
+      "t": 0.82
+     }
+    ]
+   ]
+  },
+  {
+   "type": "hook",
+   "from": 1.2,
+   "to": 2.4,
+   "accentLine": 1,
+   "lines": [
+    [
+     {
+      "w": "ON",
+      "t": 1.07
+     },
+     {
+      "w": "EXPENSIVE",
+      "t": 1.21
+     }
+    ],
+    [
+     {
+      "w": "SOFTWARE",
+      "t": 1.61
+     }
+    ]
+   ]
+  },
+  {
+   "type": "behindHead",
+   "from": 2.4,
+   "to": 3.85,
+   "text": "GITHUB",
+   "matte": "matte1.webm",
+   "y": 450
+  },
+  {
+   "type": "subtitle",
+   "from": 2.4,
+   "to": 3.85,
+   "big": [
+    "9"
+   ],
+   "words": [
+    {
+     "w": "Here",
+     "t": 2.44
+    },
+    {
+     "w": "are",
+     "t": 2.66
+    },
+    {
+     "w": "9",
+     "t": 2.84
+    },
+    {
+     "w": "GitHub",
+     "t": 2.94
+    },
+    {
+     "w": "repositories",
+     "t": 3.24
+    }
+   ]
+  },
+  {
+   "type": "questionCard",
+   "from": 3.85,
+   "to": 5.95,
+   "small": [
+    {
+     "w": "which",
+     "t": 3.78
+    },
+    {
+     "w": "can",
+     "t": 4.04
+    },
+    {
+     "w": "save",
+     "t": 4.22
+    },
+    {
+     "w": "you",
+     "t": 4.44
+    }
+   ],
+   "big": [
+    {
+     "w": "thousands",
+     "t": 4.62
+    },
+    {
+     "w": "of",
+     "t": 5.04
+    },
+    {
+     "w": "dollars",
+     "t": 5.18
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "from": 5.95,
+   "to": 8.2,
+   "accentLine": 1,
+   "size": 76,
+   "lines": [
+    [
+     {
+      "w": "NUMBER",
+      "t": 6.04
+     },
+     {
+      "w": "1",
+      "t": 6.34
+     }
+    ],
+    [
+     {
+      "w": "OPEN",
+      "t": 6.83
+     },
+     {
+      "w": "HIGGSFIELD",
+      "t": 7.1
+     },
+     {
+      "w": "AI",
+      "t": 7.67
+     }
+    ]
+   ]
+  },
+  {
+   "type": "subtitle",
+   "from": 8.2,
+   "to": 8.85,
+   "words": [
+    {
+     "w": "Like",
+     "t": 8.28
+    },
+    {
+     "w": "Higgsfield,",
+     "t": 8.54
+    }
+   ]
+  },
+  {
+   "type": "chips",
+   "from": 8.85,
+   "to": 10.75,
+   "heading": "MAKE AI",
+   "items": [
+    {
+     "w": "Images",
+     "t": 9.56
+    },
+    {
+     "w": "Videos",
+     "t": 10.13
+    }
+   ]
+  },
+  {
+   "type": "blueCard",
+   "from": 10.8,
+   "to": 14.85,
+   "boxes": [
+    {
+     "w": "#2 Voice Studio",
+     "t": 11.63
+    },
+    {
+     "w": "AI voices like ElevenLabs",
+     "t": 12.9
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "from": 15.0,
+   "to": 16.7,
+   "accentLine": 1,
+   "lines": [
+    [
+     {
+      "w": "NUMBER",
+      "t": 15.15
+     },
+     {
+      "w": "3",
+      "t": 15.52
+     }
+    ],
+    [
+     {
+      "w": "OPENSEO",
+      "t": 15.95
+     }
+    ]
+   ]
+  },
+  {
+   "type": "lowerThird",
+   "from": 16.7,
+   "to": 19.6,
+   "words": [
+    {
+     "w": "Like",
+     "t": 16.76
+    },
+    {
+     "w": "Semrush,",
+     "t": 17.07
+    },
+    {
+     "w": "analyze",
+     "t": 17.61
+    },
+    {
+     "w": "SEO",
+     "t": 18.1
+    },
+    {
+     "w": "and",
+     "t": 18.36
+    },
+    {
+     "w": "backlinks",
+     "t": 18.61
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "from": 19.7,
+   "to": 21.3,
+   "accentLine": 1,
+   "lines": [
+    [
+     {
+      "w": "NUMBER",
+      "t": 19.85
+     },
+     {
+      "w": "4",
+      "t": 20.21
+     }
+    ],
+    [
+     {
+      "w": "APPFLOWY",
+      "t": 20.57
+     }
+    ]
+   ]
+  },
+  {
+   "type": "questionCard",
+   "from": 21.3,
+   "to": 24.6,
+   "small": [
+    {
+     "w": "Notion's",
+     "t": 21.4
+    },
+    {
+     "w": "open",
+     "t": 21.81
+    },
+    {
+     "w": "source",
+     "t": 22.05
+    },
+    {
+     "w": "alternative",
+     "t": 22.38
+    }
+   ],
+   "big": [
+    {
+     "w": "local",
+     "t": 23.18
+    },
+    {
+     "w": "AI",
+     "t": 23.59
+    },
+    {
+     "w": "support",
+     "t": 23.81
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "from": 24.7,
+   "to": 26.3,
+   "accentLine": 1,
+   "size": 80,
+   "lines": [
+    [
+     {
+      "w": "NUMBER",
+      "t": 24.86
+     },
+     {
+      "w": "5",
+      "t": 25.32
+     }
+    ],
+    [
+     {
+      "w": "OPENWHISPR",
+      "t": 25.94
+     }
+    ]
+   ]
+  },
+  {
+   "type": "chips",
+   "from": 26.3,
+   "to": 29.8,
+   "heading": "VOICE TYPING",
+   "items": [
+    {
+     "w": "like Wispr Flow",
+     "t": 27.6
+    },
+    {
+     "w": "Offline",
+     "t": 28.93
+    }
+   ]
+  },
+  {
+   "type": "glowWord",
+   "from": 29.9,
+   "to": 31.55,
+   "words": [
+    {
+     "w": "#6",
+     "t": 30.45
+    },
+    {
+     "w": "OPENPROJECT",
+     "t": 30.67
+    }
+   ]
+  },
+  {
+   "type": "chips",
+   "from": 31.55,
+   "to": 34.2,
+   "heading": "LIKE ASANA",
+   "items": [
+    {
+     "w": "Projects",
+     "t": 32.64
+    },
+    {
+     "w": "Tasks",
+     "t": 33.5
+    }
+   ]
+  },
+  {
+   "type": "blueCard",
+   "from": 34.25,
+   "to": 38.25,
+   "boxes": [
+    {
+     "w": "#7 Cal.com",
+     "t": 34.9
+    },
+    {
+     "w": "like Calendly",
+     "t": 36.32
+    },
+    {
+     "w": "schedule meetings",
+     "t": 37.0
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "from": 38.3,
+   "to": 39.95,
+   "accentLine": 1,
+   "lines": [
+    [
+     {
+      "w": "NUMBER",
+      "t": 38.41
+     },
+     {
+      "w": "8",
+      "t": 38.79
+     }
+    ],
+    [
+     {
+      "w": "CHATWOOT",
+      "t": 39.25
+     }
+    ]
+   ]
+  },
+  {
+   "type": "lowerThird",
+   "from": 39.95,
+   "to": 42.75,
+   "words": [
+    {
+     "w": "Manage",
+     "t": 40.02
+    },
+    {
+     "w": "all",
+     "t": 40.38
+    },
+    {
+     "w": "the",
+     "t": 40.6
+    },
+    {
+     "w": "customer",
+     "t": 40.81
+    },
+    {
+     "w": "messages",
+     "t": 41.27
+    },
+    {
+     "w": "in",
+     "t": 41.73
+    },
+    {
+     "w": "an",
+     "t": 41.9
+    },
+    {
+     "w": "inbox",
+     "t": 42.07
+    }
+   ]
+  },
+  {
+   "type": "questionCard",
+   "from": 42.85,
+   "to": 44.55,
+   "small": [
+    {
+     "w": "And",
+     "t": 43.02
+    },
+    {
+     "w": "number",
+     "t": 43.19
+    },
+    {
+     "w": "nine",
+     "t": 43.49
+    }
+   ],
+   "big": [
+    {
+     "w": "Cap",
+     "t": 44.12
+    }
+   ]
+  },
+  {
+   "type": "chips",
+   "from": 44.55,
+   "to": 47.0,
+   "heading": "LIKE LOOM",
+   "items": [
+    {
+     "w": "Share",
+     "t": 45.2
+    },
+    {
+     "w": "Screen record",
+     "t": 45.75
+    }
+   ]
+  },
+  {
+   "type": "subtitle",
+   "from": 47.2,
+   "to": 49.0,
+   "big": [
+    "9"
+   ],
+   "words": [
+    {
+     "w": "Now",
+     "t": 47.4
+    },
+    {
+     "w": "all",
+     "t": 47.6
+    },
+    {
+     "w": "these",
+     "t": 47.79
+    },
+    {
+     "w": "9",
+     "t": 48.07
+    },
+    {
+     "w": "GitHub",
+     "t": 48.18
+    },
+    {
+     "w": "repositories",
+     "t": 48.51
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "from": 49.0,
+   "to": 50.25,
+   "accentLine": 1,
+   "lines": [
+    [
+     {
+      "w": "NEED",
+      "t": 49.1
+     },
+     {
+      "w": "FREE",
+      "t": 49.33
+     }
+    ],
+    [
+     {
+      "w": "LINKS?",
+      "t": 49.57
+     }
+    ]
+   ]
+  },
+  {
+   "type": "hook",
+   "from": 50.25,
+   "to": 52.1,
+   "accentLine": 0,
+   "size": 80,
+   "lines": [
+    [
+     {
+      "w": "WRITE",
+      "t": 50.68
+     },
+     {
+      "w": "GITHUB",
+      "t": 50.93
+     }
+    ],
+    [
+     {
+      "w": "IN",
+      "t": 51.23
+     },
+     {
+      "w": "THE",
+      "t": 51.36
+     },
+     {
+      "w": "COMMENTS",
+      "t": 51.54
+     }
+    ]
+   ]
+  },
+  {
+   "type": "endCard",
+   "from": 52.1,
+   "to": 53.93,
+   "title": "I will DM you all the links",
+   "url": "@so10xai"
+  }
+ ]
 }

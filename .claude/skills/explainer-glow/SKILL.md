@@ -50,8 +50,15 @@ B-roll goes through the same script (`public/broll1.mp4`, …).
 ```bash
 python3 ../scripts/transcribe.py public/raw.mp4 words.json small
 ```
-faster-whisper, word-level. Needs huggingface.co reachable for the model. For Hindi /
-Hinglish use `medium` and check every word by ear — caption text must match what is said.
+faster-whisper, word-level. `[model]` can be a name (needs huggingface.co) or a local
+CTranslate2 folder; 4th arg forces the language (`en`, `hi`). Indian-English TTS often
+auto-detects as `hi` — force `en` if the words come back as English.
+
+Whisper scrambles word order and collapses timestamps on long passes. Fix: split at pauses
+(`ffmpeg -af silencedetect=noise=-35dB:d=0.18`), transcribe each chunk alone, compare the
+passes, and time words inside each chunk proportionally to their length from the chunk's
+silence-end. For TTS/avatar voices this is accurate to ~2 frames. Product names come out
+wrong most often — list every uncertain one to the user before rendering the final.
 
 ### 3. Plan the edit — write `src/edit.json`
 
@@ -75,6 +82,13 @@ Pacing from the reference: a visual change every **~3.9 s on average**, never mo
 Full-screen cards and B-roll hide the face but the raw audio keeps playing underneath.
 
 Never put words on screen that the speaker did not say. Shorten, don't paraphrase.
+
+**Framing:** overlays sit for a face in the upper ~40% (reference). If the face is lower,
+set `yShift` (px) so every caption/chip stays below the chin — a HeyGen desk avatar with
+the chin at y≈1060 needs `yShift: 300`. `behindHead.y` must overlap the top of the hair
+(hair-top y − ~130) or the "behind the head" effect is lost. Hook `size` (default 92)
+drops to 72–80 for lines over ~14 characters. Yellow on a warm/orange wall needs the
+dark text shadow (built in).
 
 Schema: see `src/types.ts`. Example: `src/edit.json` (exercises every element).
 

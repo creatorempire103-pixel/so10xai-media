@@ -1,0 +1,31 @@
+{
+  "video": "raw.mp4",
+  "duration": 12.6,
+  "brand": {"bold": "SO10X", "regular": "AI", "show": true},
+  "broll": [
+    {"src": "broll.mp4", "from": 3.9, "to": 5.2, "look": "screen"}
+  ],
+  "events": [
+    {"type": "hook", "from": 0.0, "to": 1.4, "accentLine": 1, "lines": [
+      [{"w": "HOW", "t": 0.05}, {"w": "TO", "t": 0.3}],
+      [{"w": "GROW", "t": 0.6}, {"w": "FASTER", "t": 0.9}]]},
+    {"type": "behindHead", "from": 1.4, "to": 2.8, "text": "AI-READY", "matte": "matte1.webm"},
+    {"type": "hook", "from": 1.4, "to": 2.8, "accentLine": 0, "lines": [
+      [{"w": "YOUR", "t": 1.45}, {"w": "STORE", "t": 1.7}]]},
+    {"type": "chips", "from": 2.8, "to": 3.9, "heading": "MAKE SURE", "items": [
+      {"w": "Titles", "t": 2.95}, {"w": "Categories", "t": 3.25}, {"w": "Prices", "t": 3.55}]},
+    {"type": "lowerThird", "from": 4.0, "to": 5.2, "words": [
+      {"w": "1.", "t": 4.05}, {"w": "Describe", "t": 4.15}, {"w": "your", "t": 4.35}, {"w": "product", "t": 4.5},
+      {"w": "photos", "t": 4.7}, {"w": "in", "t": 4.85}, {"w": "alt", "t": 4.95}, {"w": "text", "t": 5.05}]},
+    {"type": "questionCard", "from": 5.2, "to": 6.6,
+      "small": [{"w": "That", "t": 5.25}, {"w": "say", "t": 5.45}, {"w": "exactly", "t": 5.65}],
+      "big": [{"w": "what", "t": 5.9}, {"w": "you", "t": 6.1}, {"w": "sell", "t": 6.3}]},
+    {"type": "blueCard", "from": 6.6, "to": 8.0, "boxes": [
+      {"w": "who it's for", "t": 7.0}, {"w": "why it's worth it", "t": 7.45}]},
+    {"type": "glowWord", "from": 8.0, "to": 9.2, "words": [{"w": "START", "t": 8.05}, {"w": "TODAY", "t": 8.5}]},
+    {"type": "subtitle", "from": 9.2, "to": 10.4, "big": ["MATCH"], "words": [
+      {"w": "are", "t": 9.25}, {"w": "accurate", "t": 9.4}, {"w": "and", "t": 9.7}, {"w": "MATCH", "t": 9.85}]},
+    {"type": "label", "from": 9.6, "to": 10.9, "text": "Products", "x": 150, "y": 1150},
+    {"type": "endCard", "from": 10.9, "to": 12.6, "title": "Explore AI Automation", "url": "your-site.com"}
+  ]
+}

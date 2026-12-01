@@ -50,11 +50,11 @@ const RevealWord: React.FC<{w: Word; color: string; dim?: string; style?: React.
 };
 
 // ---------- 1. Hook caption: 2 lines, heavy wide caps, white / accent ----------
-export const Hook: React.FC<{lines: Word[][]; accentLine?: number; to: number; colors: Colors}> = ({lines, accentLine = 1, to, colors}) => {
+export const Hook: React.FC<{lines: Word[][]; accentLine?: number; size?: number; to: number; colors: Colors}> = ({lines, accentLine = 1, size = 92, to, colors}) => {
   const frame = useCurrentFrame();
   return (
     <AbsoluteFill style={{justifyContent: 'center', alignItems: 'center', opacity: exitOpacity(frame, to)}}>
-      <div style={{marginTop: 80, textAlign: 'center', fontFamily: F.hook, fontSize: 92, lineHeight: 0.98, textShadow: '0 4px 18px rgba(0,0,0,.45)'}}>
+      <div style={{marginTop: 80, textAlign: 'center', fontFamily: F.hook, fontSize: size, lineHeight: 0.98, textShadow: '0 4px 18px rgba(0,0,0,.45)'}}>
         {lines.map((line, i) => (
           <div key={i}>
             {line.map((w, j) => (
@@ -108,14 +108,14 @@ export const GlowWord: React.FC<{words: Word[]; to: number}> = ({words, to}) => 
 };
 
 // ---------- 4. Text behind subject + neon grid. Needs an alpha matte (scripts/matte.py) ----------
-export const BehindHead: React.FC<{text: string; matte: string; from: number; to: number; colors: Colors}> = ({text, matte, from, to, colors}) => {
+export const BehindHead: React.FC<{text: string; matte: string; from: number; to: number; y?: number; colors: Colors}> = ({text, matte, from, to, y = 40, colors}) => {
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const p = pop(frame - sec(from), fps);
   const o = exitOpacity(frame, to);
   return (
     <AbsoluteFill style={{opacity: o}}>
-      <svg width={1080} height={700} style={{position: 'absolute', top: 0, opacity: p}}>
+      <svg width={1080} height={700} style={{position: 'absolute', top: y - 40, opacity: p}}>
         <defs>
           <filter id="neon"><feGaussianBlur stdDeviation="5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
         </defs>
@@ -129,9 +129,9 @@ export const BehindHead: React.FC<{text: string; matte: string; from: number; to
       </svg>
       <div
         style={{
-          position: 'absolute', top: 40, width: '100%', textAlign: 'center', fontFamily: F.tall,
+          position: 'absolute', top: y, width: '100%', textAlign: 'center', fontFamily: F.tall,
           fontSize: 250, lineHeight: 1, color: colors.accent, letterSpacing: -2,
-          textShadow: `0 0 30px ${colors.accent}88`, transform: `scale(${0.9 + 0.1 * p})`, opacity: p,
+          textShadow: `0 10px 40px rgba(0,0,0,.6), 0 0 30px ${colors.accent}55`, transform: `scale(${0.9 + 0.1 * p})`, opacity: p,
         }}
       >
         {text}
