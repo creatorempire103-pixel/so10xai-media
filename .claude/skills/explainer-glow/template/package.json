@@ -1,0 +1,18 @@
+{
+  "name": "explainer-glow-template",
+  "private": true,
+  "scripts": {
+    "render": "remotion render src/index.ts ExplainerGlow out/after.mp4",
+    "beforeafter": "remotion render src/index.ts BeforeAfter out/before-after.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.548",
+    "remotion": "4.0.548",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "typescript": "5.4.5"
+  }
+}
