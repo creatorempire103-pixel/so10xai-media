@@ -74,5 +74,20 @@ Two finished examples are in `templates/`: `mkspec_tools_example.py` and `mkspec
     - Add a reply line for the new keyword with two options, each listing the 5 links. Insert it before the "- PLUGINS:" line.
     - If the keyword is a common English word, also add it to the "special" caption-only list.
     - Save the full prompt with `update_trigger`. Do NOT change the trigger's enabled state.
-13. **Log.** Append a line to LOG.md (date | keyword | topic | tools | media id), then commit and push.
-14. **Report** to Sonu in Hindi, at most 6 lines: what was posted, the keyword, the media id, and the credits left. Send the final mp4 and cover with SendUserFile.
+13. **Website guide** (so10xai.com). Sonu wants every reel's guide on the site, sold at ₹199 like the others. The secret download folder name is given in the scheduled task's prompt (SECRET below). Never write it into this repo.
+    - Write `guide.json` in the format at the top of `engine/tools/guide_pdf.py`. Use the TOOLS and STUDIO guides on the site as the model: an intro "steps" block, then for each tool a "link" followed by a "steps" or "prompts" block, then setup prompts and a closing "note". Include only verified facts and real links.
+    - Build the PDF: `python3 engine/tools/guide_pdf.py guide.json site/u/SECRET/`.
+    - Download the live pages into the local `site/` folder:
+      - `curl -s https://so10xai.com/ -o site/index.html`
+      - `curl -s https://so10xai.com/u/SECRET/ -o site/u/SECRET/index.html`
+    - Make `site/assets/reel-KEY.jpg`: 1200x900, cropped from a reel frame that shows the card and caption on the #F2F2F2 background, at jpg quality 88.
+    - Edit `site/index.html`:
+      - Add `{k:"KEY",t:"short title",d:"one-line description",n:1}` as the first entry of `const G=[`. Keep `n:1` only on the newest two entries.
+      - Add `KEY:"short title",` right after `"EDITOR-SKILL":"Claude Reel Editor Skill",` in `const NAMES={`.
+      - Add 1 to both "N skills & guides" counts.
+    - Edit `site/u/SECRET/index.html`: add `KEY:["title","SO10XAI-KEY.pdf"],` right after the `"EDITOR-SKILL":[...],` entry in `const P={`.
+    - Get the upload URL and keys with Hostinger `hosting_files_generate-upload-url` (username u119604142, domain so10xai.com).
+    - Run `bash engine/tools/site_upload.sh "$URL" "$AUTH" "$REST" site assets/reel-KEY.jpg u/SECRET/SO10XAI-KEY.pdf u/SECRET/index.html index.html`. Each line should end with 201 204.
+    - Check the live site with `curl "https://so10xai.com/?v=$RANDOM"`. It should contain `k:"KEY"`.
+14. **Log.** Append a line to LOG.md (date | keyword | topic | tools | media id), then commit and push.
+15. **Report** to Sonu in Hindi, at most 6 lines: what was posted, the keyword, the media id, and the credits left. Send the final mp4 and cover with SendUserFile.
