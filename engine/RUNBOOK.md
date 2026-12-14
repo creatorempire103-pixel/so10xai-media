@@ -69,6 +69,7 @@ Two finished examples are in `templates/`: `mkspec_tools_example.py` and `mkspec
     - For posting, ALWAYS make a 1080x1920 encode: `ffmpeg -i final.mp4 -vf scale=1080:1920 -c:v libx264 -preset medium -crf 20 -maxrate 8M -bufsize 16M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart <KEYWORD>_Reel.mp4` (Instagram can reject the 4K file). Copy cover.jpg as `<KEYWORD>_Cover.jpg`. Put both in the repo root.
     - Also copy the 4K final.mp4 and cover to /mnt/user-data/outputs/ for Sonu.
     - Commit and push, check that the raw URLs return 200, then post with Windsor. Write the returned media id down; you need it for LOG.md.
+    - The cover (banner) is REQUIRED: always pass `cover_url` (the raw URL of `<KEYWORD>_Cover.jpg`, which must return 200). Never post a reel without its cover. Sonu wants the cover on every reel.
     - Only post ONCE. If create_video_post returns an error, check get_data (media_caption) for your keyword before trying again, so you never post twice.
     - After posting, `git rm` both files, commit and push.
 12. **Auto-reply.**
