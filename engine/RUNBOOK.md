@@ -62,9 +62,10 @@ Two finished examples are in `templates/`: `mkspec_tools_example.py` and `mkspec
    - Run `bash engine/mix.sh silent.mp4 vo.wav music.wav sfx.wav final.mp4`.
    - Then QC a contact sheet of the final video (fps=1.5) and fix any problems.
 9. **Cover.** `python3 engine/tools/cover.py cover.jpg --hero <logo> --kicker "..." --big "LINE1" "LINE2" --sub "..." --logos <5 logos>`.
-10. **Caption.**
+10. **Caption.** Sonu's rule: the caption must NOT reveal the tools, names, links or steps. Those go only in the comment reply, so people have to comment.
     - First line: `Comment "KEYWORD" and I'll send you all 5 links <emoji>`.
-    - Then a one-line hook, a numbered list (tool → what it does), "Save this ... 🔖", and 10 hashtags.
+    - Then 1–2 short teaser lines that build curiosity about what they get. Do not name any tool, and do not add a numbered list.
+    - Then "Save this ... 🔖" and 10 hashtags. Hashtags must stay generic; never use a tool's name as a hashtag.
 11. **Post.**
     - For posting, ALWAYS make a 1080x1920 encode: `ffmpeg -i final.mp4 -vf scale=1080:1920 -c:v libx264 -preset medium -crf 20 -maxrate 8M -bufsize 16M -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart <KEYWORD>_Reel.mp4` (Instagram can reject the 4K file). Copy cover.jpg as `<KEYWORD>_Cover.jpg`. Put both in the repo root.
     - Also copy the 4K final.mp4 and cover to /mnt/user-data/outputs/ for Sonu.
