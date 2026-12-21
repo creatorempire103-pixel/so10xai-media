@@ -8,5 +8,5 @@ Keywords already used (any reel/carousel): SKILLS, INTERNET, FREE, PLUGINS, TEAM
 2026-12-15 | REPOS | 5 free GitHub repos everyone is starring (music: Sonu's LoVibe track) | Anthropic Skills, Cloudflare security-audit-skill, Dify, prompts.chat, AutoGPT | 18113370005634001
 2026-12-16 | VOICE (carousel) | 4 free AI voice models (no subscription) | Kokoro, Qwen3-TTS, Dia, NeuTTS | 18117329876183018 | no reel today: ElevenLabs credits used up until 10 Jan
 2026-12-17 | DECODE | 4 free tools that explain any GitHub repo in minutes | Archify, GitDiagram, Google Code Wiki, Repomix | 18144589363627115
-Earlier topics: Claude Code starter plugins (STACK), free LLM APIs (FREE), Claude skills (SKILLS), agent web access (INTERNET), AI bot team (TEAM), Claude reel editor skill (EDITOR)
 2026-12-21 | CREATOR | 5 free GitHub skills that turn your AI agent into a content team | last30days, Popost, Impeccable, Cinetic, FFmpeg Skill | 18020322878972752
+Earlier topics: Claude Code starter plugins (STACK), free LLM APIs (FREE), Claude skills (SKILLS), agent web access (INTERNET), AI bot team (TEAM), Claude reel editor skill (EDITOR)
